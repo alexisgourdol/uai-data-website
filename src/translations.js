@@ -73,8 +73,8 @@ export const TRANSLATIONS = {
                     name: "Scope",
                     status: "in daily use",
                     desc: "Issue tracker built in a week with Claude Code. The one I use to run my own work every day.",
-                    href: null,
-                    cta: null
+                    href: "https://scope.uaidata.io/",
+                    cta: "Try it"
                 },
                 {
                     name: "bpm-finder",
@@ -238,8 +238,8 @@ export const TRANSLATIONS = {
                     name: "Scope",
                     status: "utilisé au quotidien",
                     desc: "Issue tracker construit en une semaine avec Claude Code. Celui que j'utilise pour piloter mon propre travail.",
-                    href: null,
-                    cta: null
+                    href: "https://scope.uaidata.io/",
+                    cta: "Essayer"
                 },
                 {
                     name: "bpm-finder",
@@ -403,8 +403,8 @@ export const TRANSLATIONS = {
                     name: "Scope",
                     status: "em uso diário",
                     desc: "Issue tracker construído em uma semana com Claude Code. É o que eu uso todo dia para gerenciar meu próprio trabalho.",
-                    href: null,
-                    cta: null
+                    href: "https://scope.uaidata.io/",
+                    cta: "Testar"
                 },
                 {
                     name: "bpm-finder",
